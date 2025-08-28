@@ -51,6 +51,7 @@ def main():
                 CREATE TABLE IF NOT EXISTS orders (
                     id BIGINT AUTO_INCREMENT,
                     created_at TIMESTAMP NOT NULL,
+                    SORT KEY (created_at),
                     PRIMARY KEY (id)
                 )
             """)
